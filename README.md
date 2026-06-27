@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+I'm currently wokring toward the github foundation certification as someone who has barely used github at all this was offically started in 6/27/26. Hopefully this account will have tons of personal projects so I can get employed and all that shabang. I am Spiderman.
 <!--
 **ahmedyounus268-syed/ahmedyounus268-syed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
